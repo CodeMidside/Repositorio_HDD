@@ -33,4 +33,4 @@ class Persona:
         self.__edad = edad
 
     def __str__(self):
-        return f"Nombre: {self.__nombre} - Edad: {self.__edad}"
+        return f"{self.__nombre} ({self.__edad})"
